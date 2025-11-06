@@ -1,0 +1,14 @@
+{
+  "name": "ON24 Form Styling",
+  "component": true,
+  "about_url": "https://github.com/dereklputnam/discourse-on24-form",
+  "license_url": null,
+  "authors": "Derek Putnam",
+  "theme_version": "1.0.0",
+  "minimum_discourse_version": "2.8.0",
+  "maximum_discourse_version": null,
+  "assets": {},
+  "color_schemes": {},
+  "modifiers": {},
+  "learn_more": "https://meta.discourse.org/t/beginners-guide-to-using-discourse-themes/91966"
+}
