@@ -3,8 +3,13 @@ import { apiInitializer } from "discourse/lib/api";
 export default apiInitializer("0.8", (api) => {
   api.onPageChange(() => {
     setTimeout(() => {
-      const iframe = document.querySelector("iframe[src*='on24.com/wcc/r/']");
+      // Look for any iframe that contains 'on24.com' in the src
+      // This will match various ON24 URL patterns
+      const iframe = document.querySelector("iframe[src*='on24.com']");
       if (!iframe) return;
+
+      // Log the iframe src for debugging
+      console.log("ON24 iframe detected:", iframe.src);
 
       iframe.style.height = "660px";
       iframe.style.marginTop = "-10px";
